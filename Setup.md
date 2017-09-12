@@ -64,3 +64,27 @@ ssh root@<nome-da-placa>.local
 
 ### Instalação do Python 3
 Informações encontradas [aqui](https://software.intel.com/en-us/blogs/2017/02/07/installing-python-36-on-your-intel-edison)
+
+Por padrão, apenas o Python 2.7 está instalado. Para instalar o Python 3.6, acesse a placa e dentro dela, siga as instruções abaixo a partir do diretório `~`:
+
+Faça o download do source do Python 3 e o extraia.
+```
+$ wget --no-check-certificate https://www.python.org/ftp/python/3.6.0/Python-3.6.0.tgz
+$ tar -xvf Python-3.6.0.tgz
+```
+
+Mova para o diretório, chame o _configure_ e _make_
+```
+cd Python-3.6.0/  
+./configure --with-pydebug  
+make -s -j4
+```
+
+**Ao invés de seguir as instruções do passo 5 contido no link acima**, chame por:
+```
+$ sudo make install
+```
+
+A diferença é que neste caso **não** estamos removendo o Python 2 nativo do sistema, ambas versões serão mantidas. Desta forma o Python 3 já vira com o _pip_. 
+
+(a versão do tutorial não possui o pip)
