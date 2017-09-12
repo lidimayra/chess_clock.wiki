@@ -90,3 +90,5 @@ $ sudo make install
 A diferença é que neste caso **não** estamos removendo o Python 2 nativo do sistema, ambas versões serão mantidas. Desta forma o Python 3 já vira com o _pip_. 
 
 (a versão do tutorial não possui o pip)
+
+Agora é possível chamar o Python 3, utilizando o comando `python3` e o pip através do `pip3`
