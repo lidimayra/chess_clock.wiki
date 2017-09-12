@@ -1,6 +1,8 @@
 ## Setup no Linux
 - **Não** usar as ferramentas de interface. As ferramentas estão desatualizadas e fazem o request em páginas que não existem mais.
 
+![](iot_data.png)
+
 ### Flashing
 - As instruções abaixo são retiradas [daqui](https://software.intel.com/en-us/flashing-firmware-on-your-intel-edison-board-linux)
 
