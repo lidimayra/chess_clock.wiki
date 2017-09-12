@@ -30,7 +30,7 @@ sudo ./flashall.sh
 
 *Obs:  A página da intel não faz uso do `sudo`. Sem ele, o programa não é executado e não há nenhuma mensagem de erro que explique o motivo de forma clara.
 
-Acesse a placa via comunicação serial (usei o ssh manager screen) e chame o comando `reboot` para reinicializá-la.
+Acesse a placa via comunicação serial (usei o ssh manager screen) e chame o comando `reboot` para reinicializá-la. **Sem esse reboot, o script `flashall` não executa corretamente**
 
 Aguarde até que o script `flashall` seja concluído
 
