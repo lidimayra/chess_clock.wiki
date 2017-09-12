@@ -59,7 +59,7 @@ $ ssh root@<número-do-ip>
 ou
 
 ```
-ssh root@<nome-da-placa>.local
+$ ssh root@<nome-da-placa>.local
 ```
 
 ### Instalação do Python 3
