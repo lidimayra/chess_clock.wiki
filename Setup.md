@@ -1,1 +1,35 @@
 ## Setup no Linux
+- **Não** usar as ferramentas de interface. As ferramentas estão desatualizadas e fazem o request em páginas que não existem mais.
+
+### Flashing
+- Seguir as instruções encontradas [aqui](https://software.intel.com/en-us/flashing-firmware-on-your-intel-edison-board-linux)
+
+Instalação do _dfu-util_
+```
+$ sudo apt-get install dfu-util
+```
+
+Crie um diretório um subdiretório para o armazenamento da imagem:
+```
+$ mkdir edison
+$ cd edison
+$ mkdir image
+```
+
+No subdiretório criado para a imagem, faça o download da imagem mais recente em https://software.intel.com/iot/hardware/edison/downloads
+
+Extraia os arquivos.
+```
+$ unzip iot-devkit-prof-dev-image-edison-20160606-patch.zip
+```
+
+Realize o flash rodando o script **como administrador**:
+```
+sudo ./flashall.sh
+```
+
+*Obs:  A página da intel não faz uso do `sudo`. Sem ele, o programa não é executado e não há nenhuma mensagem de erro que explique o motivo de forma clara.
+
+Acesse a placa via comunicação serial (usei o ssh manager screen) e chame o comando `reboot` para reinicializá-la.
+
+Aguarde até que o script `flashall` seja concluído
