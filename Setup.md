@@ -49,3 +49,18 @@ Outra forma de obtê-lo é através do comando `configure_edison --showWiFiIP`
 Para listar as redes configuradas, utilize o comando `ifconfig`.
 
 Mais informações [aqui](https://software.intel.com/en-us/connecting-your-intel-edison-board-using-wifi)
+
+### Acesso via SSH
+Para acessar a placa via ssh, basta chamar
+```
+$ ssh root@<número-do-ip>
+```
+
+ou
+
+```
+ssh root@<nome-da-placa>.local
+```
+
+### Instalação do Python 3
+Informações encontradas [aqui](https://software.intel.com/en-us/blogs/2017/02/07/installing-python-36-on-your-intel-edison)
