@@ -33,3 +33,19 @@ sudo ./flashall.sh
 Acesse a placa via comunicação serial (usei o ssh manager screen) e chame o comando `reboot` para reinicializá-la.
 
 Aguarde até que o script `flashall` seja concluído
+
+### Configurações da placa
+Acesse a placa via comunicação serial
+
+```
+$ sudo screen /dev/ttyUSB0 115200
+```
+
+Execute o comando `configure_edison --setup` e siga as instruções para definir um nome para a placa, uma senha e conectá-la à uma rede WiFi.
+
+Após a conexão, o IP é exibido. Este IP pode ser utilizado para acessar a placa via ssh futuramente.
+Outra forma de obtê-lo é através do comando `configure_edison --showWiFiIP`
+
+Para listar as redes configuradas, utilize o comando `ifconfig`.
+
+Mais informações [aqui](https://software.intel.com/en-us/connecting-your-intel-edison-board-using-wifi)
