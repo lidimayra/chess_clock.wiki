@@ -2,7 +2,7 @@
 - **Não** usar as ferramentas de interface. As ferramentas estão desatualizadas e fazem o request em páginas que não existem mais.
 
 ### Flashing
-- Seguir as instruções encontradas [aqui](https://software.intel.com/en-us/flashing-firmware-on-your-intel-edison-board-linux)
+- As instruções abaixo são retiradas [daqui](https://software.intel.com/en-us/flashing-firmware-on-your-intel-edison-board-linux)
 
 Instalação do _dfu-util_
 ```
