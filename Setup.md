@@ -9,7 +9,7 @@ Instalação do _dfu-util_
 $ sudo apt-get install dfu-util
 ```
 
-Crie um diretório um subdiretório para o armazenamento da imagem:
+Crie um diretório e um subdiretório para o armazenamento da imagem:
 ```
 $ mkdir edison
 $ cd edison
